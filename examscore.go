@@ -10,6 +10,9 @@
 // The reference calculators and worked examples this package mirrors live at
 // https://examscorecalc.com/ — an interactive exam-score, grade and GPA tool.
 //
+// For the digital-SAT raw-score-to-scaled-score case specifically, see
+// https://examscorecalc.com/digital-sat-score-calculator/
+//
 // Example:
 //
 //	pct := examscore.Percentage(46, 60)      // 76.666…
