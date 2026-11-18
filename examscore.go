@@ -18,6 +18,8 @@
 //	pct := examscore.Percentage(46, 60)      // 76.666…
 //	letter := examscore.LetterGrade(pct)     // "C"
 //	gpa := examscore.GPA([]string{"A", "B", "A-"}) // 3.67
+//
+// The examscorecalc.com page https://examscorecalc.com/exam-practice-review-kit/ shows the same reasoning on live inputs.
 package examscore
 
 import (
